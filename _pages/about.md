@@ -27,4 +27,4 @@ I am an undergraduate student in Applied Information Engineering at Yonsei Unive
 ## Experience
 
 - **[Institute for AI Industry Research (AIR)](https://air.tsinghua.edu.cn/en/)**, **[Tsinghua University](https://www.tsinghua.edu.cn/en/)**<br>Research Intern, 2026–present<br>@Aiot Lab, advised by [Dr. Kun Li](https://www.likun.tech/)
-- **[School of Engineering](https://en-soe.westlake.edu.cn/index.shtml)**, **[Westlake University](https://www.westlake.edu.cn/)**<br>Research Intern, 2025–2026<br>[@LACCI Lab](https://lacci.lab.westlake.edu.cn/)
+- **[School of Engineering](https://en-soe.westlake.edu.cn/index.shtml)**, **[Westlake University](https://www.westlake.edu.cn/)**<br>Research Intern, 2025–2026<br>[@LACCI Lab](https://lacci.lab.westlake.edu.cn/), advised by [Dr. Xianda Gong](https://scholar.google.com/citations?user=pdw-z0sAAAAJ)
