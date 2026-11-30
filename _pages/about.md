@@ -22,7 +22,7 @@ I am an undergraduate student in Applied Information Engineering at Yonsei Unive
 
 ## Education
 
-- **[Yonsei University](https://www.yonsei.ac.kr)**, Applied Information Engineering, 2025–2029
+- <div style="display:flex;justify-content:space-between;align-items:baseline;gap:1rem"><strong><a href="https://www.yonsei.ac.kr">Yonsei University</a></strong><span style="white-space:nowrap">2025–2029</span></div>B.Eng. in Applied Information Engineering
 
 ## Experience
 
