@@ -18,7 +18,7 @@ latest_posts:
   enabled: false
 ---
 
-I am an undergraduate student in Applied Information Engineering at Yonsei University, with research experience at Tsinghua University and Westlake University. My research focuses on computer vision and scientific computing.
+I am an undergraduate student in Applied Information Engineering at Yonsei University, with research experience at Tsinghua University and Westlake University. My research focuses on generative models and scientific computing.
 
 ## Education
 
