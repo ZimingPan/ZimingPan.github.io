@@ -9,7 +9,7 @@ profile:
   image_circular: false
   more_info: >
     <p>Yonsei University<br>Sinchon Campus<br>50 Yonsei-ro, Seodaemun-gu<br>Seoul 03722, Republic of Korea</p>
-    <p><a href="mailto:panziming@yonsei.ac.kr">panziming@yonsei.ac.kr</a></p>
+    <p><a href="mailto:ziming@yonsei.ac.kr">ziming@yonsei.ac.kr</a></p>
 selected_papers: true
 social: false
 announcements:
