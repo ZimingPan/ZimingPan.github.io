@@ -18,7 +18,7 @@ latest_posts:
   enabled: false
 ---
 
-I am an undergraduate student in Applied Information Engineering at Yonsei University, with research experience at Tsinghua University and Westlake University. My research focuses on computer vision and scientific computing. At Tsinghua University, I was advised by [Prof. Kun Li](https://www.likun.tech/).
+I am an undergraduate student in Applied Information Engineering at Yonsei University, with research experience at Tsinghua University and Westlake University. My research focuses on computer vision and scientific computing.
 
 ## Education
 
@@ -26,5 +26,5 @@ I am an undergraduate student in Applied Information Engineering at Yonsei Unive
 
 ## Experience
 
-- **[Institute for AI Industry Research (AIR)](https://air.tsinghua.edu.cn/en/)**, **[Tsinghua University](https://www.tsinghua.edu.cn/en/)**<br>Research Intern, 2026–present<br>@Aiot Group
+- **[Institute for AI Industry Research (AIR)](https://air.tsinghua.edu.cn/en/)**, **[Tsinghua University](https://www.tsinghua.edu.cn/en/)**<br>Research Intern, 2026–present<br>@Aiot Lab, advised by [Dr. Kun Li](https://www.likun.tech/)
 - **[School of Engineering](https://en-soe.westlake.edu.cn/index.shtml)**, **[Westlake University](https://www.westlake.edu.cn/)**<br>Research Intern, 2025–2026<br>[@LACCI Lab](https://lacci.lab.westlake.edu.cn/)
